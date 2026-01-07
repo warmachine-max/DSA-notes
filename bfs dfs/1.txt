@@ -1,0 +1,20 @@
+200 — Number of Islands
+695 — Max Area of Island
+733 — Flood Fill
+1020 — Number of Enclaves
+1905 — Count Sub Islands
+130 — Surrounded Regions
+417 — Pacific Atlantic Water Flow
+994 — Rotting Oranges
+286 — Walls and Gates (pure BFS multi-source)
+1091 — Shortest Path in Binary Matrix
+463 — Island Perimeter
+1254 — Number of Closed Islands
+542 — 01 Matrix (you did this)
+79 — Word Search
+212 — Word Search II (hard but pure DFS)
+79 Variant — Count Word Occurrences (grid DFS)
+490 — The Maze (DFS/BFS in open maze)
+505 — The Maze II (weighted BFS style but still grid)
+778 — Swim in Rising Water (DFS + binary search OR Dijkstra)
+329 — Longest Increasing Path in a Matrix (DFS with memo)  cover , how much percnto f grpah question ?
